@@ -1,0 +1,32 @@
+[gd_scene load_steps=4 format=3 uid="uid://b2fruit_scene_0001"]
+
+[ext_resource type="Script" path="res://scripts/Fruit.gd" id="1_fruit"]
+[ext_resource type="Texture2D" uid="uid://b2cherry_tex_0001" path="res://assets/textures/fruits/cherry@2x.png" id="2_cherry_tex"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_body"]
+radius = 22.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_trigger"]
+radius = 20.0
+
+[node name="Fruit" type="RigidBody2D"]
+collision_layer = 1
+collision_mask = 3
+contact_monitor = true
+max_contacts_reported = 8
+script = ExtResource("1_fruit")
+fruit_id = &"cherry"
+
+[node name="Sprite" type="Sprite2D" parent="."]
+scale = Vector2(0.44, 0.44)
+texture = ExtResource("2_cherry_tex")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_body")
+
+[node name="MergeTrigger" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 1
+
+[node name="TriggerShape" type="CollisionShape2D" parent="MergeTrigger"]
+shape = SubResource("CircleShape2D_trigger")

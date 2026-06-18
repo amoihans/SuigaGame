@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="pr" cx="0.4" cy="0.3" r="0.8">
+      <stop offset="0%" stop-color="#EEFF7F"/>
+      <stop offset="100%" stop-color="#827717"/>
+    </radialGradient>
+  </defs>
+  <!-- stem -->
+  <path d="M46 12 L46 24" stroke="#5D4037" stroke-width="3" stroke-linecap="round"/>
+  <!-- leaf -->
+  <path d="M46 16 Q56 8 70 16 Q60 24 46 20 Z" fill="#9CCC65" stroke="#33691E" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- body (gourd shape) -->
+  <path d="M50 22
+           C36 22 30 32 30 42
+           C30 50 36 56 38 64
+           C30 72 22 82 22 88
+           C22 94 30 96 50 96
+           C70 96 78 94 78 88
+           C78 82 70 72 62 64
+           C64 56 70 50 70 42
+           C70 32 64 22 50 22 Z"
+        fill="url(#pr)" stroke="#33691E" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- highlight -->
+  <ellipse cx="38" cy="38" rx="6" ry="10" fill="#FFFFFF" opacity="0.45"/>
+  <ellipse cx="34" cy="78" rx="4" ry="6" fill="#FFFFFF" opacity="0.4"/>
+  <!-- face (lower body) -->
+  <ellipse cx="44" cy="78" rx="2.8" ry="3.4" fill="#1B1B1B"/>
+  <ellipse cx="56" cy="78" rx="2.8" ry="3.4" fill="#1B1B1B"/>
+  <circle cx="44.7" cy="77" r="0.8" fill="#FFF"/>
+  <circle cx="56.7" cy="77" r="0.8" fill="#FFF"/>
+  <ellipse cx="36" cy="88" rx="3" ry="1.6" fill="#F48FB1" opacity="0.85"/>
+  <ellipse cx="64" cy="88" rx="3" ry="1.6" fill="#F48FB1" opacity="0.85"/>
+  <path d="M44 90 Q50 94 56 90" fill="none" stroke="#1B1B1B" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

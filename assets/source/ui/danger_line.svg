@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 16" width="540" height="16">
+  <defs>
+    <pattern id="stripes" width="20" height="16" patternUnits="userSpaceOnUse">
+      <rect width="20" height="16" fill="#F44336"/>
+      <path d="M0 16 L20 0" stroke="#FFFFFF" stroke-width="6"/>
+    </pattern>
+  </defs>
+  <rect x="60" y="0" width="420" height="12" fill="url(#stripes)" rx="2"/>
+</svg>

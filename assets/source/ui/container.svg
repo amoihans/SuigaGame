@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 960" width="540" height="960">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A1887F"/>
+      <stop offset="100%" stop-color="#6D4C41"/>
+    </linearGradient>
+  </defs>
+  <!-- Container left wall -->
+  <path d="M40 240 L40 880 L60 880 L60 260 L100 240 Z"
+        fill="url(#wood)" stroke="#3E2723" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Container right wall -->
+  <path d="M500 240 L500 880 L480 880 L480 260 L440 240 Z"
+        fill="url(#wood)" stroke="#3E2723" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Container bottom -->
+  <path d="M40 870 L500 870 L500 890 Q500 900 490 900 L50 900 Q40 900 40 890 Z"
+        fill="url(#wood)" stroke="#3E2723" stroke-width="3" stroke-linejoin="round"/>
+  <!-- top edge highlight -->
+  <path d="M40 240 L100 240" fill="none" stroke="#D7CCC8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M440 240 L500 240" fill="none" stroke="#D7CCC8" stroke-width="2" stroke-linecap="round"/>
+  <!-- subtle wood grain on bottom -->
+  <g stroke="#5D4037" stroke-width="0.6" opacity="0.6" fill="none">
+    <path d="M60 880 Q200 884 320 880 T480 880"/>
+    <path d="M60 890 Q200 893 320 890 T480 890"/>
+  </g>
+</svg>

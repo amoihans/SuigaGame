@@ -1,0 +1,46 @@
+[gd_scene load_steps=8 format=3 uid="uid://b2main_scene_0001"]
+
+[ext_resource type="Script" path="res://scripts/GameWorld.gd" id="1_world"]
+[ext_resource type="Texture2D" uid="uid://b2background_tex_0001" path="res://assets/textures/ui/background@2x.png" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://b2danger_tex_0001" path="res://assets/textures/ui/danger_line@2x.png" id="3_danger"]
+[ext_resource type="PackedScene" uid="uid://b2container_scene_0001" path="res://scenes/PlayArea.tscn" id="4_container"]
+[ext_resource type="PackedScene" uid="uid://b2spawner_scene_0001" path="res://scenes/Spawner.tscn" id="5_spawner"]
+[ext_resource type="PackedScene" uid="uid://b2hud_scene_0001" path="res://scenes/ui/HUD.tscn" id="6_hud"]
+[ext_resource type="PackedScene" uid="uid://b2pause_scene_0001" path="res://scenes/ui/PauseMenu.tscn" id="7_pause"]
+[ext_resource type="PackedScene" uid="uid://b2gameover_scene_0001" path="res://scenes/ui/GameOverScreen.tscn" id="8_gameover"]
+[ext_resource type="PackedScene" uid="uid://b2debug_scene_0001" path="res://scenes/DebugOverlay.tscn" id="9_debug"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_world")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(270, 480)
+texture = ExtResource("2_bg")
+centered = true
+
+[node name="DangerLine" type="Sprite2D" parent="."]
+position = Vector2(270, 280)
+texture = ExtResource("3_danger")
+
+[node name="Container" parent="." instance=ExtResource("4_container")]
+
+[node name="FruitsRoot" type="Node2D" parent="."]
+
+[node name="EffectsRoot" type="Node2D" parent="."]
+
+[node name="Spawner" parent="." instance=ExtResource("5_spawner")]
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="HUD" parent="UI" instance=ExtResource("6_hud")]
+
+[node name="PauseMenu" parent="UI" instance=ExtResource("7_pause")]
+
+[node name="GameOverScreen" parent="UI" instance=ExtResource("8_gameover")]
+
+[node name="DebugOverlay" parent="." instance=ExtResource("9_debug")]
+
+[node name="Camera2D" type="Camera2D" parent="." groups=["main_camera"]]
+position = Vector2(270, 480)
+zoom = Vector2(1, 1)
+editor_draw_screen = false

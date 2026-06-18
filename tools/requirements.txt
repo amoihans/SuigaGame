@@ -1,0 +1,7 @@
+# Preferred (pure-Rust, ships Windows wheels, no system deps)
+resvg-py>=0.3.2
+
+# Alternative backends — install whichever is easiest on your platform.
+# cairosvg>=2.7.1          # needs libcairo
+# svglib>=1.5.0            # needs reportlab >=4
+# reportlab>=4.0.0

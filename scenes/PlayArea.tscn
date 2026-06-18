@@ -1,0 +1,58 @@
+[gd_scene load_steps=8 format=3 uid="uid://b2container_scene_0001"]
+
+[ext_resource type="Script" path="res://scripts/PlayArea.gd" id="1_container"]
+[ext_resource type="Texture2D" uid="uid://b2container_tex_0001" path="res://assets/textures/ui/container@2x.png" id="2_container_tex"]
+
+[sub_resource type="RectangleShape2D" id="Rect_wall_left"]
+size = Vector2(20, 660)
+
+[sub_resource type="RectangleShape2D" id="Rect_wall_right"]
+size = Vector2(20, 660)
+
+[sub_resource type="RectangleShape2D" id="Rect_wall_bottom"]
+size = Vector2(440, 20)
+
+[sub_resource type="RectangleShape2D" id="Rect_danger"]
+size = Vector2(420, 16)
+
+[sub_resource type="WorldBoundaryShape2D" id="WBS_top"]
+normal = Vector2(0, 1)
+
+[node name="Container" type="Node2D"]
+script = ExtResource("1_container")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(270, 480)
+texture = ExtResource("2_container_tex")
+
+[node name="LeftWall" type="StaticBody2D" parent="."]
+position = Vector2(50, 560)
+collision_layer = 2
+collision_mask = 0
+
+[node name="LeftShape" type="CollisionShape2D" parent="LeftWall"]
+shape = SubResource("Rect_wall_left")
+
+[node name="RightWall" type="StaticBody2D" parent="."]
+position = Vector2(490, 560)
+collision_layer = 2
+collision_mask = 0
+
+[node name="RightShape" type="CollisionShape2D" parent="RightWall"]
+shape = SubResource("Rect_wall_right")
+
+[node name="BottomWall" type="StaticBody2D" parent="."]
+position = Vector2(270, 890)
+collision_layer = 2
+collision_mask = 0
+
+[node name="BottomShape" type="CollisionShape2D" parent="BottomWall"]
+shape = SubResource("Rect_wall_bottom")
+
+[node name="DangerZone" type="Area2D" parent="."]
+position = Vector2(270, 280)
+collision_layer = 0
+collision_mask = 1
+
+[node name="DangerShape" type="CollisionShape2D" parent="DangerZone"]
+shape = SubResource("Rect_danger")

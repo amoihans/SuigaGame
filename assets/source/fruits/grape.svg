@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="g" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#CE93D8"/>
+      <stop offset="100%" stop-color="#6A1B9A"/>
+    </radialGradient>
+  </defs>
+  <!-- stem & leaf -->
+  <path d="M50 8 L50 22" stroke="#6D4C41" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M50 12 Q40 4 30 10 Q42 18 50 12 Z" fill="#66BB6A" stroke="#1B5E20" stroke-width="1.2" stroke-linejoin="round"/>
+  <!-- grape cluster (3 rows) -->
+  <g stroke="#4A148C" stroke-width="1.2">
+    <circle cx="42" cy="32" r="11" fill="url(#g)"/>
+    <circle cx="58" cy="32" r="11" fill="url(#g)"/>
+    <circle cx="50" cy="44" r="11" fill="url(#g)"/>
+    <circle cx="32" cy="48" r="11" fill="url(#g)"/>
+    <circle cx="68" cy="48" r="11" fill="url(#g)"/>
+    <circle cx="42" cy="60" r="11" fill="url(#g)"/>
+    <circle cx="58" cy="60" r="11" fill="url(#g)"/>
+    <circle cx="50" cy="76" r="11" fill="url(#g)"/>
+    <circle cx="36" cy="80" r="10" fill="url(#g)"/>
+    <circle cx="64" cy="80" r="10" fill="url(#g)"/>
+  </g>
+  <!-- highlights -->
+  <g fill="#FFFFFF" opacity="0.5">
+    <ellipse cx="39" cy="28" rx="3" ry="2"/>
+    <ellipse cx="55" cy="28" rx="3" ry="2"/>
+    <ellipse cx="29" cy="44" rx="3" ry="2"/>
+    <ellipse cx="47" cy="40" rx="3" ry="2"/>
+    <ellipse cx="65" cy="44" rx="3" ry="2"/>
+    <ellipse cx="39" cy="56" rx="3" ry="2"/>
+    <ellipse cx="55" cy="56" rx="3" ry="2"/>
+    <ellipse cx="47" cy="72" rx="3" ry="2"/>
+    <ellipse cx="33" cy="76" rx="3" ry="2"/>
+    <ellipse cx="61" cy="76" rx="3" ry="2"/>
+  </g>
+  <!-- face on the front-most grape -->
+  <ellipse cx="46" cy="73" rx="2.4" ry="3" fill="#1B1B1B"/>
+  <ellipse cx="54" cy="73" rx="2.4" ry="3" fill="#1B1B1B"/>
+  <circle cx="46.6" cy="72.2" r="0.6" fill="#FFF"/>
+  <circle cx="54.6" cy="72.2" r="0.6" fill="#FFF"/>
+  <ellipse cx="42" cy="81" rx="2.6" ry="1.4" fill="#F48FB1" opacity="0.85"/>
+  <ellipse cx="58" cy="81" rx="2.6" ry="1.4" fill="#F48FB1" opacity="0.85"/>
+  <path d="M46 84 Q50 87 54 84" fill="none" stroke="#1B1B1B" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

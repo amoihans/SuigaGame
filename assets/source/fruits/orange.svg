@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="o" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0%" stop-color="#FFD180"/>
+      <stop offset="100%" stop-color="#E65100"/>
+    </radialGradient>
+  </defs>
+  <!-- leaf -->
+  <path d="M50 12 Q60 4 72 10 Q62 22 50 18 Z" fill="#66BB6A" stroke="#1B5E20" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M50 14 Q42 8 32 12" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/>
+  <!-- body -->
+  <circle cx="50" cy="56" r="36" fill="url(#o)" stroke="#BF360C" stroke-width="1.5"/>
+  <!-- texture dimples -->
+  <g fill="#FB8C00" opacity="0.5">
+    <circle cx="34" cy="44" r="1.2"/>
+    <circle cx="44" cy="38" r="1.2"/>
+    <circle cx="56" cy="40" r="1.2"/>
+    <circle cx="64" cy="48" r="1.2"/>
+    <circle cx="30" cy="58" r="1.2"/>
+    <circle cx="36" cy="68" r="1.2"/>
+    <circle cx="50" cy="74" r="1.2"/>
+    <circle cx="62" cy="70" r="1.2"/>
+    <circle cx="70" cy="60" r="1.2"/>
+  </g>
+  <!-- highlight -->
+  <ellipse cx="36" cy="42" rx="9" ry="6" fill="#FFFFFF" opacity="0.45"/>
+  <!-- face -->
+  <ellipse cx="42" cy="56" rx="3" ry="3.6" fill="#1B1B1B"/>
+  <ellipse cx="58" cy="56" rx="3" ry="3.6" fill="#1B1B1B"/>
+  <circle cx="42.8" cy="55" r="0.8" fill="#FFF"/>
+  <circle cx="58.8" cy="55" r="0.8" fill="#FFF"/>
+  <ellipse cx="34" cy="68" rx="3.4" ry="1.8" fill="#F48FB1" opacity="0.85"/>
+  <ellipse cx="66" cy="68" rx="3.4" ry="1.8" fill="#F48FB1" opacity="0.85"/>
+  <path d="M42 72 Q50 78 58 72" fill="none" stroke="#1B1B1B" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

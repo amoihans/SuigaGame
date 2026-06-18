@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://b2merge_fx_scene_0001"]
+
+[ext_resource type="Script" path="res://scripts/effects/MergeEffect.gd" id="1_merge_fx"]
+[ext_resource type="Texture2D" uid="uid://b2flash_tex_0001" path="res://assets/textures/effects/flash@2x.png" id="2_flash"]
+[ext_resource type="Texture2D" uid="uid://b2particle_tex_0001" path="res://assets/textures/effects/particle@2x.png" id="3_particle"]
+
+[node name="MergeEffect" type="Node2D"]
+script = ExtResource("1_merge_fx")
+
+[node name="Flash" type="Sprite2D" parent="."]
+texture = ExtResource("2_flash")
+
+[node name="Particles" type="CPUParticles2D" parent="."]
+emitting = false
+amount = 14
+lifetime = 0.6
+one_shot = true
+explosiveness = 0.8
+texture = ExtResource("3_particle")
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 120.0
+initial_velocity_max = 220.0
+scale_amount_min = 0.4
+scale_amount_max = 0.8
+color = Color(1, 0.95, 0.7, 1)

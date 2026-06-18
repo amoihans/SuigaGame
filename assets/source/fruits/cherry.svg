@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="c1" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#FF6B6B"/>
+      <stop offset="100%" stop-color="#C62828"/>
+    </radialGradient>
+    <radialGradient id="c2" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#FF8A80"/>
+      <stop offset="100%" stop-color="#B71C1C"/>
+    </radialGradient>
+  </defs>
+  <!-- stems -->
+  <path d="M50 8 Q40 18 38 28" fill="none" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/>
+  <path d="M50 8 Q60 18 62 28" fill="none" stroke="#2E7D32" stroke-width="3" stroke-linecap="round"/>
+  <!-- leaves -->
+  <path d="M30 14 Q42 8 50 18 Q40 24 30 14 Z" fill="#4CAF50" stroke="#1B5E20" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M70 14 Q58 8 50 18 Q60 24 70 14 Z" fill="#66BB6A" stroke="#1B5E20" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- cherries -->
+  <circle cx="38" cy="58" r="22" fill="url(#c1)" stroke="#7F0000" stroke-width="1.5"/>
+  <circle cx="62" cy="58" r="22" fill="url(#c2)" stroke="#7F0000" stroke-width="1.5"/>
+  <!-- highlights -->
+  <ellipse cx="32" cy="50" rx="6" ry="4" fill="#FFFFFF" opacity="0.55"/>
+  <ellipse cx="56" cy="50" rx="6" ry="4" fill="#FFFFFF" opacity="0.55"/>
+  <!-- face on right cherry (front-facing) -->
+  <ellipse cx="57" cy="56" rx="2.4" ry="3" fill="#1B1B1B"/>
+  <ellipse cx="67" cy="56" rx="2.4" ry="3" fill="#1B1B1B"/>
+  <circle cx="57.6" cy="55.4" r="0.6" fill="#FFF"/>
+  <circle cx="67.6" cy="55.4" r="0.6" fill="#FFF"/>
+  <ellipse cx="52" cy="65" rx="3" ry="1.6" fill="#F48FB1" opacity="0.85"/>
+  <ellipse cx="72" cy="65" rx="3" ry="1.6" fill="#F48FB1" opacity="0.85"/>
+  <path d="M57 70 Q62 75 67 70" fill="none" stroke="#1B1B1B" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
